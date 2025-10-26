@@ -1,0 +1,41 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configure TP-Link Vigi Alarm Server",
+        "description": "Set up the HTTP server to receive alarm notifications from your TP-Link Vigi cameras.",
+        "data": {
+          "port": "Server Port"
+        },
+        "data_description": {
+          "port": "The port number the HTTP server will listen on (1-65535). Make sure this port is accessible from your Vigi cameras."
+        }
+      }
+    },
+    "error": {
+      "port_already_configured": "This port is already configured for another instance.",
+      "unknown": "Unexpected error occurred."
+    },
+    "abort": {
+      "already_configured": "Device is already configured"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Configure TP-Link Vigi Alarm Server",
+        "description": "Update the server port configuration. Note: Changing the port will restart the server.",
+        "data": {
+          "port": "Server Port"
+        },
+        "data_description": {
+          "port": "The port number the HTTP server will listen on (1-65535)."
+        }
+      }
+    },
+    "error": {
+      "port_already_configured": "This port is already configured for another instance.",
+      "unknown": "Unexpected error occurred."
+    }
+  }
+}
